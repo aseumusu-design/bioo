@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Settings</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bgOverlay"></div>
+  <main class="adminWrap">
+    <section id="loginBox" class="adminCard">
+      <h1>Admin Login</h1>
+      <p>Masukkan PIN admin.</p>
+      <input id="pinInput" type="password" placeholder="PIN admin" />
+      <button id="loginBtn">Masuk</button>
+      <small>PIN default: 1234, bisa diganti di file admin.js</small>
+    </section>
+
+    <section id="adminPanel" class="adminCard hidden">
+      <h1>Menu Setting Bio</h1>
+      <label>Nama</label>
+      <input id="nameInput" placeholder="Nama bio" />
+      <label>Bio / Deskripsi</label>
+      <textarea id="bioInput" placeholder="Tulis bio keren kamu"></textarea>
+      <label>URL Foto Profil IMBB</label>
+      <input id="avatarInput" placeholder="https://i.ibb.co/xxxx/foto.jpg" />
+      <label>URL Video Background</label>
+      <input id="videoInput" placeholder="https://example.com/video.mp4" />
+      <label>URL Audio Background</label>
+      <input id="audioInput" placeholder="https://example.com/audio.mp3" />
+
+      <hr />
+      <h2>Tambah Tautan</h2>
+      <div class="grid2">
+        <input id="linkTitle" placeholder="Judul: WhatsApp" />
+        <input id="linkIcon" placeholder="Ikon/emoji: 💬" />
+      </div>
+      <input id="linkUrl" placeholder="URL: https://..." />
+      <button id="addLinkBtn">Tambah Link</button>
+      <div id="linkList" class="adminLinks"></div>
+
+      <button id="saveBtn" class="saveBtn">Simpan ke Firebase</button>
+      <a href="index.html" class="previewBtn">Lihat Halaman Bio</a>
+      <p id="status"></p>
+    </section>
+  </main>
+
+  <script type="module" src="firebase-config.js"></script>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

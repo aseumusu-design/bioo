@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Bio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <video id="bgVideo" autoplay muted loop playsinline></video>
+  <div class="bgOverlay"></div>
+  <audio id="bgAudio" loop></audio>
+
+  <main class="wrap">
+    <section class="card neon-card">
+      <img id="avatar" class="avatar" src="https://i.ibb.co/7JvQh4y/avatar.png" alt="Foto profil" />
+      <h1 id="name">Cyber Bio</h1>
+      <p id="bio">Loading bio...</p>
+      <div id="links" class="links"></div>
+      <button id="playAudio" class="audioBtn">▶ Musik</button>
+    </section>
+  </main>
+
+  <script type="module" src="firebase-config.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
